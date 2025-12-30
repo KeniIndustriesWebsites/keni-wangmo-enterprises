@@ -40,13 +40,10 @@ export default function RootLayout({
   return (
     <html lang="en" className="bg-background text-foreground">
       <body className={`${geist.variable} ${geistMono.variable} antialiased`}>
-        <div className="relative isolate min-h-screen bg-[radial-gradient(circle_at_top,_rgba(255,255,255,0.35),_transparent_55%)]">
-          <div className="pointer-events-none absolute inset-x-6 top-12 inset-y-0 rounded-3xl border border-white/10 bg-white/30 blur-3xl" aria-hidden="true"></div>
-          <div className="relative z-10 flex min-h-screen flex-col">
-            <Navbar />
-            <main className="flex-1 pt-20 sm:pt-24">{children}</main>
-            <Footer />
-          </div>
+        <div className="flex min-h-screen flex-col">
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <Footer />
         </div>
         <Analytics />
       </body>

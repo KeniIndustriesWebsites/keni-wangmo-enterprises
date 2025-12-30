@@ -46,55 +46,52 @@ const process = [
 
 export default function Home() {
   return (
-    <div className="flex flex-col gap-24 pb-28">
-      <section className="relative isolate overflow-hidden">
-        <div className="absolute inset-x-0 top-0 -z-10 mx-auto h-[480px] max-w-4xl rounded-full bg-gradient-to-b from-primary/15 via-primary/5 to-transparent blur-3xl" />
-        <div className="mx-auto flex max-w-6xl flex-col gap-12 px-6 pt-12 sm:pt-16 lg:flex-row lg:items-stretch lg:gap-16">
-          <div className="flex flex-1 flex-col justify-between gap-10">
-            <div className="space-y-6">
-              <div className="inline-flex items-center gap-3 rounded-full border border-border/60 bg-background/80 px-4 py-2 text-xs uppercase tracking-[0.35em] text-muted-foreground">
-                Since 2016
-                <span className="h-1 w-1 rounded-full bg-foreground"></span>
-                Kangra, HP
-              </div>
-              <h1 className="text-4xl font-semibold leading-tight text-balance sm:text-5xl lg:text-6xl">
-                Minimal, reliable, and future-proof commercial kitchen equipments.
-              </h1>
-              <p className="text-base text-muted-foreground sm:text-lg">
-                Wangmo Enterprises orchestrates sourcing, imports, and delivery of industrial food-service equipment for
-                hotels, cloud kitchens, institutions, and boutique cafés etc...
-              </p>
-            </div>
-            <div className="flex flex-wrap items-center gap-4">
+    <div className="flex flex-col gap-24 ">
+      <section className="border-y border-border/70 bg-card">
+        <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 lg:grid-cols-[1.3fr_0.7fr]">
+          <div className="space-y-8">
+            <p className="text-[11px] uppercase tracking-[0.4em] text-muted-foreground">Since 2016 · Kangra, HP</p>
+            <h1 className="text-4xl font-semibold leading-tight text-balance sm:text-5xl lg:text-6xl">
+              Industrial kitchen equipments 
+            </h1>
+            <p className="max-w-3xl text-base text-muted-foreground sm:text-lg">
+              Wangmo Enterprises delivers kitchen equipments for hotels, institutions, cloud
+              kitchens, and boutique cafés. We stay obsessive about compliance paperwork, electrics, ventilation, and
+              finishing touches that chefs notice.
+            </p>
+            <div className="flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-semibold text-background shadow-lg shadow-foreground/10 transition hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 border border-foreground px-6 py-3 text-xs font-semibold uppercase tracking-[0.35em] text-foreground transition hover:bg-foreground hover:text-background"
               >
-                Book a discovery call
+                Book discovery
                 <ArrowRight className="h-4 w-4" />
               </Link>
-              <Link href="/products" className="text-sm font-medium text-muted-foreground underline-offset-4 hover:text-foreground">
+              <Link
+                href="/products"
+                className="inline-flex items-center gap-2 border border-foreground px-6 py-3 text-xs font-semibold uppercase tracking-[0.35em] text-foreground transition hover:bg-foreground hover:text-background"
+              >
                 Browse catalog
+                <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
-            <dl className="grid grid-cols-2 gap-6 rounded-3xl border border-border/60 bg-white/70 p-6 text-sm text-muted-foreground shadow-lg shadow-black/5 sm:grid-cols-3">
+            <dl className="grid gap-6 border-t border-b border-border/70 py-6 text-sm text-muted-foreground sm:grid-cols-3">
               <div>
-                <dt className="text-xs uppercase tracking-[0.3em]">Installations</dt>
-                <dd className="text-2xl font-semibold text-foreground">120+</dd>
+                <dt className="text-[11px] uppercase tracking-[0.35em]">Installations</dt>
+                <dd className="text-3xl font-semibold text-foreground">120+</dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-[0.3em]">Product Lines</dt>
-                <dd className="text-2xl font-semibold text-foreground">18</dd>
+                <dt className="text-[11px] uppercase tracking-[0.35em]">Product Lines</dt>
+                <dd className="text-3xl font-semibold text-foreground">18</dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-[0.3em]">Turnaround</dt>
-                <dd className="text-2xl font-semibold text-foreground">3-5 wks</dd>
+                <dt className="text-[11px] uppercase tracking-[0.35em]">Turnaround</dt>
+                <dd className="text-3xl font-semibold text-foreground">3-5 wks</dd>
               </div>
             </dl>
           </div>
-
-          <div className="relative flex flex-1 flex-col gap-6 rounded-[2.5rem] border border-white/50 bg-gradient-to-b from-white/70 to-white/30 p-6 shadow-2xl shadow-primary/10">
-            <div className="relative h-140 overflow-hidden rounded-2xl border border-border/60">
+          <div className="space-y-6">
+            <div className="relative h-96 border border-border/70">
               <Image
                 src="https://plus.unsplash.com/premium_photo-1678375722686-c7ea507c3003?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8a2l0Y2hlbiUyMHV0ZW5zaWxzfGVufDB8fDB8fHww"
                 alt="Minimal commercial kitchen"
@@ -104,65 +101,51 @@ export default function Home() {
                 priority
               />
             </div>
-            <div className="grid gap-4 rounded-2xl border border-border/60 bg-white/80 p-5 text-sm text-muted-foreground">
-              <div className="flex items-center gap-3">
-                <div className="h-10 w-10 rounded-full border border-border/70 bg-accent/40" />
-                <p className="text-sm text-foreground">Pan India OEM relationships with cold-chain, bakery & prep specialists.</p>
-              </div>
-              <div className="flex items-center gap-3">
-                <div className="h-10 w-10 rounded-full border border-border/70 bg-primary/10" />
-                <p>Centralized procurement documents aligned with FSSAI and hospitality audits.</p>
-              </div>
+            <div className="border border-border/70 p-5 text-sm text-muted-foreground">
+              <p className="text-foreground">Pan India OEM relationships with cold-chain, bakery & prep specialists.</p>
+              <p className="mt-3">Centralized procurement documents aligned with FSSAI and hospitality audits.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto flex max-w-6xl flex-col gap-10 px-6">
-        <div className="flex flex-col gap-4">
-          <p className="text-xs uppercase tracking-[0.35em] text-muted-foreground">Capabilities</p>
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end">
-            <h2 className="text-3xl font-semibold text-balance sm:text-4xl">
-              Built for culinary teams that expect precision, hygiene, and timeless finishes.
-            </h2>
-            <Link href="/about" className="text-sm font-medium text-muted-foreground underline-offset-8 hover:text-foreground">
-              Learn about our proprietorship
-            </Link>
+      <section className="mx-auto flex max-w-6xl flex-col gap-12 px-6">
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.4em] text-muted-foreground">Capabilities</p>
+            <h2 className="mt-2 text-3xl font-semibold sm:text-4xl">Precision support for chefs, contractors, and auditors.</h2>
           </div>
+          <Link href="/about" className="text-xs uppercase tracking-[0.35em] text-muted-foreground hover:text-foreground">
+            Proprietorship details
+          </Link>
         </div>
         <div className="grid gap-6 lg:grid-cols-3">
           {capabilities.map((item) => (
-            <div key={item.title} className="group relative overflow-hidden rounded-3xl border border-border/70 bg-card/70 p-6 shadow-lg shadow-black/5">
-              <span className="absolute inset-x-4 top-0 h-[1px] bg-gradient-to-r from-transparent via-foreground/30 to-transparent" />
-              <item.icon className="mb-6 h-10 w-10 text-foreground/70" />
-              <h3 className="text-xl font-semibold mb-3">{item.title}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">{item.description}</p>
+            <div key={item.title} className="border border-border/70 p-6">
+              <item.icon className="h-10 w-10 text-foreground" />
+              <h3 className="mt-4 text-xl font-semibold">{item.title}</h3>
+              <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="bg-secondary/60 py-20">
+      <section className="border-y border-border/70 bg-secondary/40 py-16">
         <div className="mx-auto flex max-w-6xl flex-col gap-12 px-6">
-          <div className="flex flex-col gap-3 text-center">
-            <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Inventory snapshot</p>
-            <h2 className="text-3xl font-semibold sm:text-4xl">Signature categories we keep on rotation.</h2>
+          <div className="text-center">
+            <p className="text-[11px] uppercase tracking-[0.35em] text-muted-foreground">Inventory snapshot</p>
+            <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Signature categories we keep on rotation.</h2>
           </div>
           <div className="grid gap-8 md:grid-cols-3">
             {categoryHighlights.map((cat) => (
-              <div key={cat.name} className="rounded-3xl border border-border/50 bg-white/80 p-4 shadow-xl shadow-black/5">
-                <div className="relative mb-5 h-56 overflow-hidden rounded-2xl border border-border/60">
-                  <Image
-                    src={cat.image}
-                    alt={cat.name}
-                    fill
-                    className="object-cover"
-                  />
+              <div key={cat.name} className="flex flex-col border border-border/70">
+                <div className="relative aspect-[4/3] border-b border-border/70">
+                  <Image src={cat.image} alt={cat.name} fill className="object-cover" />
                 </div>
-                <div className="space-y-3">
+                <div className="flex flex-1 flex-col gap-3 p-4">
                   <h3 className="text-xl font-semibold">{cat.name}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">{cat.blurb}</p>
-                  <Link href="/products" className="inline-flex items-center gap-2 text-sm font-medium text-foreground">
+                  <Link href="/products" className="mt-auto inline-flex items-center gap-2 text-xs uppercase tracking-[0.3em] text-foreground">
                     Explore <ArrowRight className="h-4 w-4" />
                   </Link>
                 </div>
@@ -172,15 +155,15 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto flex max-w-6xl flex-col gap-10 px-6">
-        <div className="flex flex-col gap-4">
-          <p className="text-xs uppercase tracking-[0.35em] text-muted-foreground">How we partner</p>
-          <h2 className="text-3xl font-semibold sm:text-4xl">Transparent, three-phase procurement to keep chefs in control.</h2>
+      <section className="mx-auto flex max-w-6xl flex-col gap-12 px-6">
+        <div>
+          <p className="text-[11px] uppercase tracking-[0.35em] text-muted-foreground">How we partner</p>
+          <h2 className="mt-2 text-3xl font-semibold sm:text-4xl">Transparent, three-phase procurement to keep chefs in control.</h2>
         </div>
         <div className="grid gap-6 md:grid-cols-3">
           {process.map((step) => (
-            <div key={step.stage} className="rounded-3xl border border-border/60 bg-card/70 p-6 shadow-lg shadow-black/5">
-              <p className="text-xs uppercase tracking-[0.4em] text-muted-foreground">Phase {step.stage}</p>
+            <div key={step.stage} className="border border-border/70 p-6">
+              <p className="text-[11px] uppercase tracking-[0.4em] text-muted-foreground">Phase {step.stage}</p>
               <h3 className="mt-4 text-2xl font-semibold">{step.title}</h3>
               <p className="mt-4 text-sm text-muted-foreground leading-relaxed">{step.detail}</p>
             </div>
@@ -188,26 +171,26 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-4xl rounded-[2.5rem] border border-border/60 bg-gradient-to-br from-foreground via-foreground/95 to-foreground/80 px-8 py-14 text-background shadow-2xl shadow-primary/30">
-        <div className="flex flex-col gap-6 text-center">
-          <p className="text-xs uppercase tracking-[0.4em] text-background/70">Next steps</p>
+      <section className="border border-border/80 bg-foreground text-background">
+        <div className="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-14 text-center">
+          <p className="text-[11px] uppercase tracking-[0.4em] text-background/80">Next steps</p>
           <h2 className="text-3xl font-semibold text-balance sm:text-4xl">
-            Bring us your menu, covers, or throughput goals—we’ll respond with a tight, minimalist equipment roadmap.
+            Bring us your menu, covers, or throughput goals—we’ll return with a precise equipment roadmap.
           </h2>
-          <p className="text-sm text-background/70">
+          <p className="text-sm text-background/80">
             Outline desired categories, quantities, or finishing standards, and we will share ready-to-evaluate kits with delivery timelines.
           </p>
           <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-background px-6 py-3 text-sm font-semibold text-foreground"
+              className="inline-flex items-center justify-center gap-2 border border-background px-6 py-3 text-xs font-semibold uppercase tracking-[0.35em] text-background"
             >
               Request a quotation
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href="/about"
-              className="inline-flex items-center justify-center rounded-full border border-background/30 px-6 py-3 text-sm font-semibold text-background"
+              className="inline-flex items-center justify-center border border-background/40 px-6 py-3 text-xs font-semibold uppercase tracking-[0.35em] text-background"
             >
               View enterprise details
             </Link>

@@ -1,11 +1,33 @@
+"use client";
 import Link from "next/link"
 import Image from "next/image"
-import productImages from "@/lib/productImages.json"
+
+import productData from "@/lib/productImages.json"
+import { Card, CardHeader, CardTitle, CardContent, CardDescription } from "@/components/ui/card"
+import { Select, SelectTrigger, SelectContent, SelectItem, SelectValue } from "@/components/ui/select"
+
+import * as React from "react"
+
 
 export default function Products() {
+  // Flatten all products with category info
+  const categories = productData.categories || [];
+  const allProducts = categories.flatMap((cat) =>
+    cat.products.map((prod) => ({ ...prod, category: cat.name, categoryId: cat.id, categoryType: cat.type }))
+  );
+
+  // Get unique category options
+  const categoryOptions = categories.map((cat) => ({ id: cat.id, name: cat.name }));
+
+  const [selectedCategory, setSelectedCategory] = React.useState<string | undefined>(undefined);
+
+  const filteredProducts = allProducts.filter((p) => {
+    return !selectedCategory || p.categoryId === selectedCategory;
+  });
+
   return (
-    <div className="space-y-20 pb-28">
-      <section className="bg-secondary/70 py-20">
+    <div className="space-y-20">
+      <section className="bg-secondary/70 pt-20">
         <div className="mx-auto flex max-w-5xl flex-col gap-6 px-6 text-center">
           <p className="text-xs uppercase tracking-[0.35em] text-muted-foreground">Collections</p>
           <h1 className="text-4xl font-semibold text-balance sm:text-5xl">Curated, compliant equipment programs.</h1>
@@ -17,35 +39,35 @@ export default function Products() {
       </section>
 
       <section className="mx-auto max-w-6xl px-6">
+        <div className="flex flex-wrap gap-4 mb-8">
+          <Select value={selectedCategory} onValueChange={setSelectedCategory}>
+            <SelectTrigger className="w-100">
+              <SelectValue placeholder="Filter by Category" />
+            </SelectTrigger>
+            <SelectContent className="backdrop-blur-md bg-background/80 max-h-60 overflow-y-auto">
+              <SelectItem value={undefined}> -  All Categories</SelectItem>
+              {categoryOptions.map((cat) => (
+                <SelectItem key={cat.id} value={cat.id}>{cat.name}</SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {productImages.map((product) => (
-            <div key={product.name} className="group flex flex-col gap-4 rounded-3xl border border-border/70 bg-card/80 p-5 shadow-black/5 shadow-lg">
-              <div className="relative h-78 overflow-hidden rounded-2xl border border-border/60 ">
-                <Image
-                  src={product.image}
-                  alt={product.name}
-                  fill
-                  sizes="(min-width: 1024px) 320px, 100vw"
-                  className="object-contain transition duration-500 group-hover:scale-105"
-                />
-              </div>
-              <div className="flex flex-1 flex-col justify-between gap-4">
-                <div>
-                  <p className="text-xs uppercase tracking-[0.35em] text-muted-foreground">Category</p>
-                  <h3 className="mt-2 text-xl font-semibold">{product.name}</h3>
-                  <p className="mt-3 text-sm text-muted-foreground">
-                    Evaluated SKUs with documented specs, recommended load, and finishing details ready for architects.
-                  </p>
-                </div>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center justify-between rounded-2xl border border-border px-4 py-3 text-sm font-semibold text-foreground transition hover:bg-foreground hover:text-background"
-                >
-                  Request shortlist
-                  <span aria-hidden>→</span>
-                </Link>
-              </div>
-            </div>
+          {filteredProducts.map((product) => (
+            <Card key={product.id}>
+              <CardHeader>
+                <CardTitle>{product.name}</CardTitle>
+                <CardDescription>{product.category} &mdash; {product.productType}</CardDescription>
+              </CardHeader>
+              <CardContent>
+                {/* Product images can be rendered here if available */}
+                {product.images && product.images.length > 0 ? (
+                  <img src={product.images[0]} alt={product.name} className="w-full h-40 object-contain rounded-lg" />
+                ) : (
+                  <div className="w-full h-40 flex items-center justify-center bg-muted rounded-lg text-muted-foreground text-xs">No image</div>
+                )}
+              </CardContent>
+            </Card>
           ))}
         </div>
       </section>

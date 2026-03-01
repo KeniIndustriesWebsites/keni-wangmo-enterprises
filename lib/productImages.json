@@ -132,5 +132,56 @@
         { "id": "under-counter-dishwasher", "name": "Under Counter Dishwasher", "productType": "dishwasher", "images": ["https://www.rmkitchenequipment.com/wp-content/uploads/2024/04/UNDER-COUNTER-DISHWASHER.jpg"] }
       ]
     }
+    ,
+    {
+      "id": "floorcare-equipment",
+      "name": "Floorcare Equipment",
+      "type": "cleaning",
+      "products": [
+        {
+          "id": "nilfisk-sc250",
+          "name": "Nilfisk SC250 Scrubber-Dryer",
+          "productType": "scrubber",
+          "images": ["https://5.imimg.com/data5/SELLER/Default/2023/7/324487571/LA/DY/FX/12275890/sc250-1.png"],
+          "description": "Compact walk-behind scrubber-dryer for small, hard-to-reach areas. Lithium battery, up to 40 minutes runtime; cord-free and quiet operation."
+        },
+        {
+          "id": "nilfisk-sc500",
+          "name": "Nilfisk SC500 Scrubber-Dryer",
+          "productType": "scrubber",
+          "images": ["https://5.imimg.com/data5/SELLER/Default/2023/6/320417095/KK/LW/WC/12275890/sc500-1.png"],
+          "description": "Walk-behind scrubber-dryer with OneTouch controls, SmartFlow and SilentTech for daytime cleaning and efficient water/chemical use."
+        },
+        {
+          "id": "nilfisk-sc3500",
+          "name": "Nilfisk SC3500 Ride-On Scrubber",
+          "productType": "ride-on-scrubber",
+          "images": ["https://www.nilfisk.com/product-images-1920/SC3500GO-right-ps-Original-JNHELTN.webp"],
+          "description": "Ride-on scrubber offering high productivity, long runtime (up to 4 hours) and large 110L tank for big indoor areas.",
+          "link": "https://nilfiskindia.com/scrubbers/"
+        },
+        {
+          "id": "nilfisk-sc6000",
+          "name": "Nilfisk SC6000 Ride-On Scrubber",
+          "productType": "ride-on-scrubber",
+          "images": ["https://cdn-klbpf.nitrocdn.com/MEHFYfZEbSElFgmIehjTnhftcGEiUsoH/assets/images/optimized/rev-27d918d/aspel.com.au/wp-content/uploads/2022/02/SC6000-masked-L-1-scaled-1700x1700.jpg"],
+          "description": "Next-generation ride-on scrubber dryer for very large areas — long runtimes, high working speed and SmartFlow water/detergent control."
+        },
+        {
+          "id": "viper-as380",
+          "name": "Viper AS380 Micro Scrubber",
+          "productType": "micro-scrubber",
+          "images": ["https://aspel.com.au/wp-content/uploads/2022/02/AS380_B-hero-1-scaled.jpg"],
+          "description": "Compact micro scrubber/dryer ideal for narrow areas; easy to manoeuvre and service for light to medium duty cleaning."
+        },
+        {
+          "id": "viper-as4325",
+          "name": "Viper AS43 Series Scrubber",
+          "productType": "scrubber",
+          "images": ["https://www.nilfisk.com/product-images-1920/AS4325_from-side-right-ps-Original-JNUHJTM.webp"],
+          "description": "User-friendly scrubbing machines (cable or battery) with eco/silent modes, ergonomic handling and convenient controls."
+        }
+      ]
+    }
   ]
 }

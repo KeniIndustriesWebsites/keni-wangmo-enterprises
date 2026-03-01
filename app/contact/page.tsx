@@ -3,7 +3,7 @@ import { Clock3, Mail, MapPin } from "lucide-react"
 const contactCards = [
   {
     title: "Primary email",
-    detail: "wangmoenterprises@gmail.com",
+    detail: "wangmoenterprises@gmail.com & info@wangmoenterprises.com",
     helptext: "Fastest response window within 24–48 hours.",
     icon: Mail,
   },

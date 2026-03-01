@@ -44,7 +44,7 @@ export function Footer() {
 
           <div className="space-y-3 text-sm text-muted-foreground">
             <p className="text-[11px] uppercase tracking-[0.4em]">Contact</p>
-            <p className="text-foreground">wangmoenterprises@gmail.com</p>
+            <p className="text-foreground">info@wangmoenterprises.com</p>
             <p>
               Norbulingka, Sidhpur Road, Yol
               <br />

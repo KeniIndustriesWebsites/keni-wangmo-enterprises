@@ -4,44 +4,44 @@ import { ArrowRight, Factory, ShieldCheck, Sparkles } from "lucide-react"
 
 const capabilities = [
   {
-    title: "Tailored Procurement",
-    description: "We curate commercial-grade equipment kits based on output, footprint, and compliance needs.",
+    title: "Site-Ready Planning",
+    description: "We map floor type, traffic, shift timing, and cleaning SOPs before finalizing machine specifications.",
     icon: Factory,
   },
   {
-    title: "Reliable Imports",
-    description: "Certified partnerships with global OEMs ensure lead times stay short and documentation airtight.",
+    title: "Proven Machine Portfolio",
+    description: "From compact scrubber-driers to ride-on units, we source equipment families used across modern facilities.",
     icon: ShieldCheck,
   },
   {
-    title: "On-ground Support",
-    description: "From layout planning to installation-ready checklists, we help crews start serving sooner.",
+    title: "Operator Enablement",
+    description: "We support handover with practical usage notes, preventive checks, and maintenance coordination.",
     icon: Sparkles,
   },
 ]
 
 const categoryHighlights = [
   {
-    name: "Cooking Suites",
-    blurb: "Multi-burner islands, combi ovens, pressure fryers, and tandoor-ready ranges for peak rush hours.",
-    image: "https://www.cateringinsight.com/2021/02/Basalt-Ramore-Portrush-Galgorm-Group-crop.jpg",
+    name: "Compact Scrubber-Driers",
+    blurb: "Fast, flexible cleaning for small to medium zones, including corridors, retail aisles, and furnished spaces.",
+    image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    name: "Full Kitchen",
-    blurb: "Reach-in chillers, blast freezers, and low-noise refrigeration for curated mise en place.",
-    image: "https://www.montaguecompany.com/wp-content/uploads/2022/03/J36A2225.jpg",
+    name: "Walk-Behind Machines",
+    blurb: "Efficient daily cleaning on medium-sized facilities with controlled water flow and operator-friendly handling.",
+    image: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    name: "Showcase & Service",
-    blurb: "Display counters, coffee ranges, bar equipment, and modular service stations that stay guest-ready.",
-    image: "https://images-cdn.ubuy.co.in/693a1ca45046ce4a68080636-coffee-bar-cabinet-3-tier-coffee.jpg",
+    name: "Ride-On Cleaning Machinery",
+    blurb: "High-productivity options for warehouses, production floors, airports, and large-format commercial sites.",
+    image: "https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=1200&q=80",
   },
 ]
 
 const process = [
-  { stage: "01", title: "Discovery", detail: "Requirement mapping, throughput goals, and compliance checklist." },
-  { stage: "02", title: "Sourcing", detail: "Global supplier alignment, costing, and consolidated logistics." },
-  { stage: "03", title: "Delivery", detail: "Coordinated dispatch, site-ready inspection, and onboarding notes." },
+  { stage: "01", title: "Assessment", detail: "Site survey, floor-condition mapping, and shift-based cleaning requirement analysis." },
+  { stage: "02", title: "Selection", detail: "Machine matching by area size, runtime targets, and facility hygiene priorities." },
+  { stage: "03", title: "Deployment", detail: "Dispatch planning, operator briefing, and maintenance-ready handover documentation." },
 ]
 
 export default function Home() {
@@ -51,13 +51,11 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 lg:grid-cols-[1.3fr_0.7fr]">
           <div className="space-y-8">
             <p className="text-[11px] uppercase tracking-[0.4em] text-muted-foreground">Since 2016 · Kangra, HP</p>
-            <h1 className="text-4xl font-semibold leading-tight text-balance sm:text-5xl lg:text-6xl">
-              Industrial kitchen equipments 
-            </h1>
+            <h1 className="text-4xl font-semibold leading-tight text-balance sm:text-5xl lg:text-6xl">Industrial Cleaning Equipment & Machinery</h1>
             <p className="max-w-3xl text-base text-muted-foreground sm:text-lg">
-              Wangmo Enterprises delivers kitchen equipments for hotels, institutions, cloud
-              kitchens, and boutique cafés. We stay obsessive about compliance paperwork, electrics, ventilation, and
-              finishing touches that chefs notice.
+              Wangmo Enterprises supplies commercial cleaning equipment for facilities, institutions,
+              retail environments, healthcare spaces, and industrial sites. We focus on dependable machinery,
+              practical operating workflows, and long-term service continuity.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link
@@ -82,7 +80,7 @@ export default function Home() {
               </div>
               <div>
                 <dt className="text-[11px] uppercase tracking-[0.35em]">Product Lines</dt>
-                <dd className="text-3xl font-semibold text-foreground">18</dd>
+                <dd className="text-3xl font-semibold text-foreground">22</dd>
               </div>
               <div>
                 <dt className="text-[11px] uppercase tracking-[0.35em]">Turnaround</dt>
@@ -93,8 +91,8 @@ export default function Home() {
           <div className="space-y-6">
             <div className="relative h-96 border border-border/70">
               <Image
-                src="https://plus.unsplash.com/premium_photo-1678375722686-c7ea507c3003?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8a2l0Y2hlbiUyMHV0ZW5zaWxzfGVufDB8fDB8fHww"
-                alt="Minimal commercial kitchen"
+                src="https://robohub.org/wp-content/uploads/2017/10/Condor-with-EcoFlex-In-use-Lt.jpg"
+                alt="Commercial cleaning machine in facility"
                 fill
                 sizes="(min-width: 1024px) 420px, 100vw"
                 className="object-cover"
@@ -102,8 +100,8 @@ export default function Home() {
               />
             </div>
             <div className="border border-border/70 p-5 text-sm text-muted-foreground">
-              <p className="text-foreground">Pan India OEM relationships with cold-chain, bakery & prep specialists.</p>
-              <p className="mt-3">Centralized procurement documents aligned with FSSAI and hospitality audits.</p>
+              <p className="text-foreground">Machine coverage includes compact, walk-behind, and ride-on scrubber-drier segments.</p>
+              <p className="mt-3">Selection framework aligned to floor type, daily area load, and operating shift windows.</p>
             </div>
           </div>
         </div>
@@ -113,7 +111,7 @@ export default function Home() {
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="text-[11px] uppercase tracking-[0.4em] text-muted-foreground">Capabilities</p>
-            <h2 className="mt-2 text-3xl font-semibold sm:text-4xl">Precision support for chefs, contractors, and auditors.</h2>
+            <h2 className="mt-2 text-3xl font-semibold sm:text-4xl">Precision support for facility teams and operations managers.</h2>
           </div>
           <Link href="/about" className="text-xs uppercase tracking-[0.35em] text-muted-foreground hover:text-foreground">
             Proprietorship details
@@ -134,12 +132,12 @@ export default function Home() {
         <div className="mx-auto flex max-w-6xl flex-col gap-12 px-6">
           <div className="text-center">
             <p className="text-[11px] uppercase tracking-[0.35em] text-muted-foreground">Inventory snapshot</p>
-            <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Signature categories we keep on rotation.</h2>
+            <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Core cleaning categories we actively supply.</h2>
           </div>
           <div className="grid gap-8 md:grid-cols-3">
             {categoryHighlights.map((cat) => (
               <div key={cat.name} className="flex flex-col border border-border/70">
-                <div className="relative aspect-[4/3] border-b border-border/70">
+                <div className="relative aspect-4/3 border-b border-border/70">
                   <Image src={cat.image} alt={cat.name} fill className="object-cover" />
                 </div>
                 <div className="flex flex-1 flex-col gap-3 p-4">
@@ -158,7 +156,7 @@ export default function Home() {
       <section className="mx-auto flex max-w-6xl flex-col gap-12 px-6">
         <div>
           <p className="text-[11px] uppercase tracking-[0.35em] text-muted-foreground">How we partner</p>
-          <h2 className="mt-2 text-3xl font-semibold sm:text-4xl">Transparent, three-phase procurement to keep chefs in control.</h2>
+          <h2 className="mt-2 text-3xl font-semibold sm:text-4xl">Transparent, three-phase delivery for cleaning machinery rollouts.</h2>
         </div>
         <div className="grid gap-6 md:grid-cols-3">
           {process.map((step) => (
@@ -175,10 +173,10 @@ export default function Home() {
         <div className="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-14 text-center">
           <p className="text-[11px] uppercase tracking-[0.4em] text-background/80">Next steps</p>
           <h2 className="text-3xl font-semibold text-balance sm:text-4xl">
-            Bring us your menu, covers, or throughput goals—we’ll return with a precise equipment roadmap.
+            Share your site size, floor type, and cleaning frequency, and we will return with a machinery roadmap.
           </h2>
           <p className="text-sm text-background/80">
-            Outline desired categories, quantities, or finishing standards, and we will share ready-to-evaluate kits with delivery timelines.
+            Share your priority zones, target runtime, and budget envelope, and we will send a practical shortlist with delivery timelines.
           </p>
           <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
             <Link

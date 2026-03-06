@@ -26,10 +26,10 @@ export default function Contact() {
     <div className="space-y-16 pb-28">
       <section className="mx-auto max-w-5xl px-6 text-center pt-12">
         <p className="text-xs uppercase tracking-[0.35em] text-muted-foreground">Contact</p>
-        <h1 className="mt-4 text-4xl font-semibold text-balance sm:text-5xl">Let’s blueprint your kitchen timeline.</h1>
+        <h1 className="mt-4 text-4xl font-semibold text-balance sm:text-5xl">Let’s plan your cleaning machinery rollout.</h1>
         <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-          Share the number of covers, cuisine style, or retrofit requirements. We respond with tailored equipment lists,
-          delivery schedules, and supporting documentation.
+          Share your facility type, floor conditions, and cleaning frequency. We respond with tailored machinery lists,
+          delivery schedules, and implementation-ready documentation.
         </p>
       </section>
 
@@ -51,19 +51,19 @@ export default function Contact() {
           <div className="space-y-4">
             <p className="text-xs uppercase tracking-[0.35em] text-muted-foreground">What to include</p>
             <ul className="space-y-3 text-sm text-muted-foreground">
-              <li>• Kitchen type (restaurant, resort, institution, bakery, commissary)</li>
-              <li>• Daily production capacity or covers</li>
+              <li>• Facility type (hospital, mall, warehouse, institution, office)</li>
+              <li>• Total floor area and key surface types</li>
               <li>• Expected go-live date and site readiness</li>
-              <li>• Any preferred OEMs, finishing, or certifications</li>
+              <li>• Preferred brands, budget range, or runtime requirements</li>
             </ul>
           </div>
           <div className="space-y-4">
             <p className="text-xs uppercase tracking-[0.35em] text-muted-foreground">What we send back</p>
             <ul className="space-y-3 text-sm text-muted-foreground">
-              <li>• Curated shortlist with technical sheets</li>
-              <li>• Delivery and installation-ready schedules</li>
-              <li>• Warranty and service partner notes</li>
-              <li>• Optional phased procurement plan</li>
+              <li>• Curated machine shortlist with technical sheets</li>
+              <li>• Delivery and commissioning-ready schedules</li>
+              <li>• Warranty, spares, and service coverage notes</li>
+              <li>• Optional phased deployment plan</li>
             </ul>
           </div>
         </div>

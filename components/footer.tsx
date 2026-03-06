@@ -20,12 +20,12 @@ export function Footer() {
               </span>
               <div>
                 <p className="text-[11px] uppercase tracking-[0.4em] text-muted-foreground">Wangmo Enterprises</p>
-                <p className="text-base font-semibold text-foreground">Commercial kitchen sourcing</p>
+                <p className="text-base font-semibold text-foreground">Cleaning equipment and machinery</p>
               </div>
             </div>
             <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
-              Proprietorship founded by Chemi Wangmo. Strategically located in Kangra, Himachal Pradesh to supply North
-              Indian hospitality brands with timeless, durable kitchen infrastructure.
+              Proprietorship founded by Chemi Wangmo. Strategically located in Kangra, Himachal Pradesh to support
+              North Indian facilities with durable commercial cleaning systems and machine procurement.
             </p>
           </div>
 

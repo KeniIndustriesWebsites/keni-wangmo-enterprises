@@ -1,6 +1,5 @@
 "use client";
 import Link from "next/link"
-import Image from "next/image"
 
 import productData from "@/lib/productImages.json"
 import { Card, CardHeader, CardTitle, CardContent, CardDescription } from "@/components/ui/card"
@@ -10,8 +9,7 @@ import * as React from "react"
 
 
 export default function Products() {
-  // Flatten all products with category info
-  const categories = productData.categories || [];
+  const categories = (productData.categories || []).filter((cat) => cat.type === "cleaning");
   const allProducts = categories.flatMap((cat) =>
     cat.products.map((prod) => ({ ...prod, category: cat.name, categoryId: cat.id, categoryType: cat.type }))
   );
@@ -19,10 +17,10 @@ export default function Products() {
   // Get unique category options
   const categoryOptions = categories.map((cat) => ({ id: cat.id, name: cat.name }));
 
-  const [selectedCategory, setSelectedCategory] = React.useState<string | undefined>(undefined);
+  const [selectedCategory, setSelectedCategory] = React.useState<string>("all");
 
   const filteredProducts = allProducts.filter((p) => {
-    return !selectedCategory || p.categoryId === selectedCategory;
+    return selectedCategory === "all" || p.categoryId === selectedCategory;
   });
 
   return (
@@ -30,10 +28,10 @@ export default function Products() {
       <section className="bg-secondary/70 pt-20">
         <div className="mx-auto flex max-w-5xl flex-col gap-6 px-6 text-center">
           <p className="text-xs uppercase tracking-[0.35em] text-muted-foreground">Collections</p>
-          <h1 className="text-4xl font-semibold text-balance sm:text-5xl">Curated, compliant equipment programs.</h1>
+          <h1 className="text-4xl font-semibold text-balance sm:text-5xl">Commercial cleaning equipment collections.</h1>
           <p className="text-muted-foreground">
-            Whether you are building a pastry lab, airline catering kitchen, or boutique coffee bar, we source modular kits
-            that respect workflow, hygiene, and energy efficiency.
+            Built for facility operations teams, this catalog includes floorcare and wash-zone machinery suitable for
+            institutions, retail sites, healthcare, and industrial environments.
           </p>
         </div>
       </section>
@@ -45,7 +43,7 @@ export default function Products() {
               <SelectValue placeholder="Filter by Category" />
             </SelectTrigger>
             <SelectContent className="backdrop-blur-md bg-background/80 max-h-60 overflow-y-auto">
-              <SelectItem value={undefined}> -  All Categories</SelectItem>
+              <SelectItem value="all">All Categories</SelectItem>
               {categoryOptions.map((cat) => (
                 <SelectItem key={cat.id} value={cat.id}>{cat.name}</SelectItem>
               ))}
@@ -66,25 +64,28 @@ export default function Products() {
                 ) : (
                   <div className="w-full h-40 flex items-center justify-center bg-muted rounded-lg text-muted-foreground text-xs">No image</div>
                 )}
+                {product.description ? (
+                  <p className="mt-4 text-sm text-muted-foreground leading-relaxed">{product.description}</p>
+                ) : null}
               </CardContent>
             </Card>
           ))}
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl rounded-[2.5rem] border border-border/70 bg-gradient-to-br from-foreground via-foreground/95 to-foreground/85 px-8 py-12 text-background">
+      <section className="mx-auto max-w-5xl rounded-[2.5rem] border border-border/70 bg-linear-to-br from-foreground via-foreground/95 to-foreground/85 px-8 py-12 text-background">
         <div className="flex flex-col gap-6 text-center">
           <h2 className="text-3xl font-semibold">Need a full BOQ?</h2>
           <p className="text-sm text-background/70">
-            Share the menu mix, number of covers, and daily production cycles. We will revert with a structured bill of
-            quantities, brand suggestions, and phased delivery roadmap.
+            Share floor area, operating shifts, and target hygiene standards. We will revert with a practical machine
+            shortlist, brand suggestions, and phased delivery roadmap.
           </p>
           <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
             <Link href="/contact" className="rounded-full bg-background px-6 py-3 text-sm font-semibold text-foreground">
-              Send brief
+              Request site plan
             </Link>
             <Link href="/about" className="rounded-full border border-background/40 px-6 py-3 text-sm font-semibold text-background">
-              Meet the team
+              Learn our process
             </Link>
           </div>
         </div>

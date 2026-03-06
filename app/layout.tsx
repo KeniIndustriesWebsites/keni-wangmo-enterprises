@@ -11,7 +11,7 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 
 export const metadata: Metadata = {
   title: "Wangmo Enterprises",
-  description: "Minimal, reliable, and future-proof commercial kitchen equipments.",
+  description: "Reliable commercial cleaning equipment, machinery, and facility hygiene solutions.",
   generator: "Next.js",
   icons: {
     icon: [
